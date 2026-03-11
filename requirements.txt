@@ -1,0 +1,8 @@
+gradio
+groq
+beautifulsoup4
+requests
+python-dotenv
+sentence-transformers
+faiss-cpu
+reportlab
