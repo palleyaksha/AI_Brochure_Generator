@@ -140,7 +140,7 @@ ai-brochure-generator
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/ai-brochure-generator
+git clone https://github.com/palleyaksha/ai-brochure-generator
 cd ai-brochure-generator
 ```
 
